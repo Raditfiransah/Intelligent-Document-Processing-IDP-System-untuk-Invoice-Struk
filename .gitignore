@@ -1,53 +1,99 @@
-# ==========================================
-# 1. FOLDER BERAT (Di Root Project Saja)
-# ==========================================
-# Tanda '/' di depan artinya hanya folder di root.
-# Jadi folder 'src/data' atau 'src/models' TIDAK akan kena hide.
-# /data/
-/models/
+# =============================================================================
+# GENERAL
+# =============================================================================
+# Environment variables
+.env
+.env.*
+!.env.example
 
-# ==========================================
-# 2. SYSTEM & PYTHON JUNK (Wajib Hide)
-# ==========================================
-# Cache python yang bikin kotor repo
+# Log files
+*.log
+*.logs
+*.svclog
+
+# Dependency directories
+node_modules/
+vendor/
+
+# =============================================================================
+# IDE & SYSTEM
+# =============================================================================
+# JetBrains (GoLand, PyCharm, IntelliJ)
+.idea/
+.vscode/
+.cursor/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# =============================================================================
+# BUILD & COMPILED ARTIFACTS
+# =============================================================================
+# Go build artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+/backend-go/main
+
+# Python artifacts
 __pycache__/
 *.py[cod]
 *$py.class
+*.egg-info/
+dist/
+build/
+*.whl
 
-# Environment folder (kalau suatu saat bikin venv lokal)
-env/
-venv/
-.env
+# React build output & dependencies
+/frontend-react/build/
+/frontend-react/dist/
+/frontend-react/node_modules/
 
-# ==========================================
-# 3. JUPYTER NOTEBOOK
-# ==========================================
-# Kita mau simpan .ipynb nya, TAPI buang checkpoint autosave-nya
-.ipynb_checkpoints
-*/.ipynb_checkpoints/*
+# =============================================================================
+# ML MODELS & DATA
+# =============================================================================
+# Ignore the models directory by default.
+# If you have small, essential models, you can un-ignore them specifically.
+/models/
 
-# ==========================================
-# 4. IDE SETTINGS (Personal)
-# ==========================================
-# Settingan PyCharm & VS Code (biar gak konflik sama teman)
-.idea/
-.vscode/
+# Large data files
+/data/
 
-# ==========================================
-# 5. FILE SAMPAH & ARTEFAK BERAT
-# ==========================================
-# Mencegah file model AI terupload tidak sengaja (misal nyasar di src)
+# Model file formats
 *.pt
 *.pth
 *.bin
 *.onnx
 *.safetensors
 *.h5
+*.joblib
 
-# File kompresi sampah (seperti file zip panjang di screenshotmu)
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# =============================================================================
+# DOCKER
+# =============================================================================
+# Ignore local Docker build context files
+.dockerignore
+
+# =============================================================================
+# MISCELLANEOUS
+# =============================================================================
+# Compressed files
 *.zip
 *.tar.gz
 *.rar
-
-# Log file
-*.log

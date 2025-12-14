@@ -1,0 +1,13 @@
+# Application dependencies
+fastapi==0.109.2
+uvicorn==0.29.0
+python-multipart==0.0.9
+pillow==10.2.0
+
+# ML model dependencies
+sentencepiece==0.2.0
+protobuf==4.25.3
+huggingface_hub==0.22.2
+transformers==4.36.2
+torch==2.1.2
+accelerate==0.25.0

@@ -1,0 +1,52 @@
+.invoice-uploader {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  max-width: 600px;
+  margin: 20px auto;
+}
+
+.invoice-uploader h3 {
+  margin-top: 0;
+  color: #2c3e50;
+}
+
+.upload-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.upload-controls input[type="file"] {
+  border: 1px solid #bdc3c7;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.upload-controls button {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s;
+}
+
+.upload-controls button:hover {
+  background-color: #2980b9;
+}
+
+.upload-controls button:disabled {
+  background-color: #95a5a6;
+  cursor: not-allowed;
+}
+
+.file-info {
+  font-style: italic;
+  color: #7f8c8d;
+}

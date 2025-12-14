@@ -1,0 +1,39 @@
+name: CI/CD Pipeline
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  test-and-build:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v3
+
+    - name: Set up Go
+      uses: actions/setup-go@v3
+      with:
+        go-version: '1.21'
+
+    - name: Build Go Backend
+      run: |
+        cd backend-go
+        go build -v ./...
+
+    - name: Test Go Backend
+      run: |
+        cd backend-go
+        go test -v ./...
+
+    - name: Build and Push Docker Images
+      if: github.ref == 'refs/heads/main' # Only run on merge to main
+      uses: docker/build-push-action@v2
+      with:
+        context: .
+        push: true
+        tags: |
+          your-dockerhub-username/go-backend:latest
+          your-dockerhub-username/ml-service:latest
+        # Add secrets for Docker Hub login

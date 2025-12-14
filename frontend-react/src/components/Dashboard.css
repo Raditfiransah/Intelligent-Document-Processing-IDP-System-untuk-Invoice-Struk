@@ -1,0 +1,49 @@
+.dashboard {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  max-width: 800px;
+  margin: 40px auto;
+}
+
+.dashboard-placeholder {
+  background-color: #ecf0f1;
+  border: 2px dashed #bdc3c7;
+  padding: 40px;
+  border-radius: 8px;
+  max-width: 800px;
+  margin: 40px auto;
+  color: #7f8c8d;
+}
+
+.invoice-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.invoice-table tr {
+  border-bottom: 1px solid #ecf0f1;
+}
+
+.invoice-table tr:last-child {
+  border-bottom: none;
+}
+
+.invoice-table td {
+  padding: 15px;
+  text-align: left;
+}
+
+.key-cell {
+  font-weight: bold;
+  color: #34495e;
+  width: 30%;
+}
+
+.value-cell {
+  color: #2c3e50;
+  white-space: pre-wrap; /* Helps in displaying formatted JSON */
+  word-break: break-all;
+}
